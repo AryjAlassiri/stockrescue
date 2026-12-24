@@ -1,10 +1,8 @@
-# StockRescue 📦
+# 📦StockRescue📦
 
 **An AI agent that helps multi-branch retailers decide what to transfer, order or discount every morning.**
 
-وكيل ذكي يساعد أصحاب المتاجر متعددة الفروع على معرفة ما سينفد وما هو راكد، ويقترح الإجراء المناسب كل صباح.
-
-🔗 **Live demo:** https://stockrescue-hypersall.streamlit.app/
+🔗 **LIVE APP:** https://stockrescue-hypersall.streamlit.app/
 
 ## The problem
 
@@ -88,5 +86,3 @@ Without a key, the app shows the template report.
 - [Aryj Alassiri](https://github.com/AryjAlassiri)
 - [Sara Mohammed](https://github.com/sara-mohamedQ)
 - [Lina Alnami](https://github.com/linaalnami)
-
-Built during the **Nmkkn AI Hackathon**. Thank you to Nmkkn and our mentors.
