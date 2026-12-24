@@ -68,9 +68,9 @@ Without a key, the app shows the template report.
 
 ## Team
 
-- Layan Almashhour ([@LayanAlmashhourCodes](https://github.com/LayanAlmashhourCodes))
-- Areej Al-Asiri ([@AryjAlassiri](https://github.com/AryjAlassiri))
-- Sara Mohamed ([@sara-mohamedQ](https://github.com/sara-mohamedQ))
-- Lina Alnaami ([@linaalnami](https://github.com/linaalnami))
+- ([@LayanAlmashhourCodes](https://github.com/LayanAlmashhourCodes))
+- ([@AryjAlassiri](https://github.com/AryjAlassiri))
+- ([@sara-mohamedQ](https://github.com/sara-mohamedQ))
+- ([@linaalnami](https://github.com/linaalnami))
 
 Built during the **Nmkkn AI Hackathon**. Thank you to Nmkkn and our mentors.
