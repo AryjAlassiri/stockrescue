@@ -22,15 +22,15 @@ A retailer with several branches often orders a product from the supplier while 
 
 **Home: daily report and suggestions**
 
-![Home screen](docs/home.png)
+![Home screen](home.png)
 
 **Stock status by branch**
 
-![Status table](docs/status-table.png)
+![Status table](status-table.png)
 
 **Product view: 7-day forecast**
 
-![Product page](docs/product.png)
+![Product page](product.png)
 
 ## How it works
 
