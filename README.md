@@ -18,6 +18,20 @@ A retailer with several branches often orders a product from the supplier while 
 - Writes a short daily report in Arabic
 - Keeps the decision with the store owner: nothing is applied without approval
 
+## Screenshots
+
+**Home: daily report and suggestions**
+
+![Home screen](docs/home.png)
+
+**Stock status by branch**
+
+![Status table](docs/status-table.png)
+
+**Product view: 7-day forecast**
+
+![Product page](docs/product.png)
+
 ## How it works
 
 `Data → Forecast → Inventory analysis → Suggestions → AI agent → Streamlit app`
@@ -32,6 +46,8 @@ All numbers are calculated in code. The agent reads them through tool calls and 
 |---|---|
 | 28-day moving average | 29.7% |
 | Chronos-Bolt | **25.6%** |
+
+Measured on synthetic data; not yet tested with real store owners.
 
 ## Data
 
@@ -68,9 +84,9 @@ Without a key, the app shows the template report.
 
 ## Team
 
-- Layan Almashhour ([@LayanAlmashhourCodes](https://github.com/LayanAlmashhourCodes))
-- Areej Al-Asiri ([@AryjAlassiri](https://github.com/AryjAlassiri))
-- Sara Mohamed ([@sara-mohamedQ](https://github.com/sara-mohamedQ))
-- Lina Alnaami ([@linaalnami](https://github.com/linaalnami))
+- [Layan Almashhour](https://github.com/LayanAlmashhourCodes)
+- [Aryj Alassiri](https://github.com/AryjAlassiri)
+- [Sara Mohammed](https://github.com/sara-mohamedQ)
+- [Lina Alnami](https://github.com/linaalnami)
 
 Built during the **Nmkkn AI Hackathon**. Thank you to Nmkkn and our mentors.
