@@ -82,7 +82,7 @@ Without a key, the app shows the template report.
 
 ## Team
 
-- [Layan Almashhour](https://github.com/LayanAlmashhourCodes)
-- [Aryj Alassiri](https://github.com/AryjAlassiri)
-- [Sara Mohammed](https://github.com/sara-mohamedQ)
-- [Lina Alnami](https://github.com/linaalnami)
+★ [Layan Almashhour](https://github.com/LayanAlmashhourCodes)
+★ [Aryj Alassiri](https://github.com/AryjAlassiri)
+★ [Sara Mohammed](https://github.com/sara-mohamedQ)
+★ [Lina Alnami](https://github.com/linaalnami)
